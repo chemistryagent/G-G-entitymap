@@ -1,0 +1,251 @@
+{
+  "version": "1.0",
+  "schema": "https://entitymap.org/spec/v1.0",
+  "publisher": {
+    "name": "GGLED",
+    "url": "https://www.ggled.net"
+  },
+  "generated": "2026-06-26T00:00:00Z",
+  "profile": "core",
+  "verificationStatus": "self-declared",
+  "entities": [
+
+    {
+      "entityId": "e001",
+      "@type": "Organization",
+      "name": "GGLED",
+      "description": "Commercial and industrial LED lighting supplier providing energy-efficient lighting products, lighting design services, and retrofit solutions.",
+      "relations": [
+        {
+          "predicate": "OFFERS",
+          "targetId": "e002",
+          "targetName": "Commercial LED Lighting"
+        },
+        {
+          "predicate": "PROVIDES",
+          "targetId": "e010",
+          "targetName": "Lighting Design"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e002",
+      "@type": "Concept",
+      "name": "Commercial LED Lighting",
+      "description": "LED lighting solutions designed for commercial and industrial facilities.",
+      "relations": [
+        {
+          "predicate": "INCLUDES",
+          "targetId": "e003",
+          "targetName": "LED High Bay Lighting"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "e004",
+          "targetName": "LED Parking Lot Lighting"
+        },
+        {
+          "predicate": "INCLUDES",
+          "targetId": "e005",
+          "targetName": "LED Wall Packs"
+        },
+        {
+          "predicate": "IMPROVES",
+          "targetId": "e011",
+          "targetName": "Energy Efficiency"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e003",
+      "@type": "Product",
+      "name": "LED High Bay Lighting",
+      "description": "High-output LED fixtures designed for warehouses, manufacturing facilities, and other spaces with high ceilings.",
+      "relations": [
+        {
+          "predicate": "USED_IN",
+          "targetId": "e020",
+          "targetName": "Warehouses"
+        },
+        {
+          "predicate": "USED_IN",
+          "targetId": "e021",
+          "targetName": "Manufacturing Facilities"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e004",
+      "@type": "Product",
+      "name": "LED Parking Lot Lighting",
+      "description": "Outdoor LED area lighting for parking lots, campuses, municipalities, and commercial properties.",
+      "relations": [
+        {
+          "predicate": "IMPROVES",
+          "targetId": "e012",
+          "targetName": "Site Safety"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e005",
+      "@type": "Product",
+      "name": "LED Wall Packs",
+      "description": "Exterior wall-mounted fixtures providing building perimeter illumination.",
+      "relations": [
+        {
+          "predicate": "USED_FOR",
+          "targetId": "e012",
+          "targetName": "Site Safety"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e006",
+      "@type": "Product",
+      "name": "Sports Lighting",
+      "description": "LED lighting systems engineered for athletic fields, stadiums, and recreational facilities.",
+      "relations": [
+        {
+          "predicate": "REQUIRES",
+          "targetId": "e010",
+          "targetName": "Lighting Design"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e007",
+      "@type": "Product",
+      "name": "LED Flood Lights",
+      "description": "High-output LED floodlights for security, signage, sports, and area illumination."
+    },
+
+    {
+      "entityId": "e008",
+      "@type": "Product",
+      "name": "LED Canopy Lighting",
+      "description": "LED fixtures designed for gas stations, parking garages, and covered outdoor spaces."
+    },
+
+    {
+      "entityId": "e009",
+      "@type": "Product",
+      "name": "LED Retrofit Kits",
+      "description": "Retrofit solutions that replace legacy lighting systems while reusing existing fixture housings.",
+      "relations": [
+        {
+          "predicate": "IMPROVES",
+          "targetId": "e011",
+          "targetName": "Energy Efficiency"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e010",
+      "@type": "Service",
+      "name": "Lighting Design",
+      "description": "Professional lighting layout and photometric analysis for commercial lighting projects.",
+      "relations": [
+        {
+          "predicate": "USES",
+          "targetId": "e013",
+          "targetName": "Photometric Analysis"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e011",
+      "@type": "Concept",
+      "name": "Energy Efficiency",
+      "description": "Reducing electrical consumption while maintaining or improving lighting performance.",
+      "relations": [
+        {
+          "predicate": "REDUCES",
+          "targetId": "e014",
+          "targetName": "Operating Costs"
+        }
+      ]
+    },
+
+    {
+      "entityId": "e012",
+      "@type": "Concept",
+      "name": "Site Safety",
+      "description": "Improved visibility and illumination that enhances pedestrian and vehicle safety."
+    },
+
+    {
+      "entityId": "e013",
+      "@type": "Concept",
+      "name": "Photometric Analysis",
+      "description": "Computer-generated lighting calculations used to verify light levels, fixture spacing, and illumination uniformity."
+    },
+
+    {
+      "entityId": "e014",
+      "@type": "Concept",
+      "name": "Operating Costs",
+      "description": "The long-term energy and maintenance expenses associated with lighting systems."
+    },
+
+    {
+      "entityId": "e015",
+      "@type": "Concept",
+      "name": "Lighting Rebates",
+      "description": "Utility incentive programs that reduce the cost of qualifying LED lighting upgrades."
+    },
+
+    {
+      "entityId": "e016",
+      "@type": "Concept",
+      "name": "DLC Certification",
+      "description": "Performance certification commonly required for commercial LED rebate eligibility."
+    },
+
+    {
+      "entityId": "e017",
+      "@type": "Concept",
+      "name": "Color Temperature",
+      "description": "Measurement describing the visual appearance of white light."
+    },
+
+    {
+      "entityId": "e018",
+      "@type": "Concept",
+      "name": "Lumen Output",
+      "description": "The total amount of visible light produced by a lighting fixture."
+    },
+
+    {
+      "entityId": "e020",
+      "@type": "Place",
+      "name": "Warehouses"
+    },
+
+    {
+      "entityId": "e021",
+      "@type": "Place",
+      "name": "Manufacturing Facilities"
+    },
+
+    {
+      "entityId": "e022",
+      "@type": "Place",
+      "name": "Commercial Buildings"
+    },
+
+    {
+      "entityId": "e023",
+      "@type": "Place",
+      "name": "Retail Stores"
+    }
+  ]
+}
